@@ -75,6 +75,79 @@ body {
     transform: scale(1.05);
 }
 
+/* Barra de navegação (fica presa no topo ao rolar) */
+.site-nav {
+    position: sticky;
+    top: 0;
+    z-index: 900;
+    background: rgba(44, 27, 18, 0.92);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.site-nav::-webkit-scrollbar {
+    display: none;
+}
+
+.site-nav ul {
+    display: flex;
+    gap: 4px;
+    width: max-content;
+    margin: 0 auto;
+    padding: 8px 12px;
+    list-style: none;
+}
+
+.site-nav a {
+    display: block;
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 999px;
+    white-space: nowrap;
+    transition: background 0.2s;
+}
+
+.site-nav a:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.site-nav a:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 1px;
+}
+
+body.high-contrast .site-nav {
+    background: #000;
+    border-bottom: 2px solid #ff0;
+}
+
+body.high-contrast .site-nav a {
+    color: #ff0;
+}
+
+/* Na página com a barra, os botões de acessibilidade ficam abaixo dela */
+body:has(.site-nav) .accessibility-menu {
+    top: 64px;
+}
+
+@media (max-width: 600px) {
+    body:has(.site-nav) .accessibility-menu {
+        top: 58px;
+    }
+}
+
+/* As seções param logo abaixo da barra ao clicar num link */
+section[id],
+nav[id] {
+    scroll-margin-top: 60px;
+}
+
 /* Accessibility Menu */
 .accessibility-menu {
     position: fixed;
@@ -399,6 +472,69 @@ body.high-contrast .logo-img {
 
 .composer-bio + .composer-bio {
     margin-top: 10px;
+}
+
+/* Menu de categorias dos lançamentos */
+.category-menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: -5px 0 18px;
+}
+
+.category-btn {
+    font-family: inherit;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--text-color, #fff);
+    background: rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 999px;
+    padding: 8px 16px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.category-btn:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.category-btn:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+}
+
+.category-btn[aria-pressed="true"] {
+    background: #fff;
+    color: #000;
+    border-color: #fff;
+}
+
+.release-item[hidden] {
+    display: none;
+}
+
+.category-empty {
+    text-align: center;
+    font-size: 0.85rem;
+    opacity: 0.8;
+    padding: 10px 0;
+}
+
+.category-empty[hidden] {
+    display: none;
+}
+
+body.high-contrast .category-btn {
+    background: #000;
+    color: #ff0;
+    border: 2px solid #ff0;
+}
+
+body.high-contrast .category-btn[aria-pressed="true"] {
+    background: #ff0;
+    color: #000;
 }
 
 /* Playlists */

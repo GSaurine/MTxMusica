@@ -77,7 +77,9 @@
                     { "@type": "MusicRecording", "name": "Voltei Pra Mim, Quando Voltei Pra Ti", "url": "https://mtxmusicas.com/musicas/voltei-pra-mim-quando-voltei-pra-ti.html" },
                     { "@type": "MusicRecording", "name": "Cê Tá Doido", "url": "https://mtxmusicas.com/musicas/ce-ta-doido.html" },
                     { "@type": "MusicRecording", "name": "Dragão do Norte", "url": "https://mtxmusicas.com/musicas/dragao-do-norte.html" },
-                    { "@type": "MusicRecording", "name": "No Banco da RAM", "url": "https://mtxmusicas.com/musicas/no-banco-da-ram.html" }
+                    { "@type": "MusicRecording", "name": "No Banco da RAM", "url": "https://mtxmusicas.com/musicas/no-banco-da-ram.html" },
+                    { "@type": "MusicRecording", "name": "Luz de Paz", "url": "https://mtxmusicas.com/musicas/luz-de-paz.html" },
+                    { "@type": "MusicRecording", "name": "Meu Canto se Abraça", "url": "https://mtxmusicas.com/musicas/meu-canto-se-abraca.html" }
                 ]
             }
         ]
@@ -106,6 +108,17 @@
             <i class="fas fa-minus"></i>
         </button>
     </div>
+
+    <nav class="site-nav" aria-label="Seções do site">
+        <ul>
+            <li><a href="#lancamentos">Lançamentos</a></li>
+            <li><a href="#proximos">Próximos</a></li>
+            <li><a href="#playlists">Playlists</a></li>
+            <li><a href="#videos">Vídeos</a></li>
+            <li><a href="#compositor">Compositor</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
 
     <main class="container">
         <header class="header">
@@ -140,69 +153,74 @@
 
         <section class="releases-section" id="lancamentos">
             <h2 class="section-title">Lançamentos</h2>
+            <div class="category-menu" role="group" aria-label="Filtrar lançamentos por categoria">
+                <button type="button" class="category-btn" data-filtro="gospel" aria-pressed="false">Gospel</button>
+                <button type="button" class="category-btn" data-filtro="sertaneja" aria-pressed="false">Sertaneja</button>
+                <button type="button" class="category-btn" data-filtro="fe-e-oracao" aria-pressed="false">Fé e Oração</button>
+            </div>
             <div class="releases-grid">
-                <a class="release-item" href="musicas/sinal-de-saudade.html">
+                <a class="release-item" data-categoria="sertaneja" href="musicas/sinal-de-saudade.html">
                     <img src="imagens/musicas/musicas_lançadas/sinal_da_saudade.jpg" alt="Capa da música Sinal da Saudade" loading="lazy">
                     <span>Sinal da Saudade</span>
                 </a>
                 
-                <a class="release-item" href="musicas/agora-chora-voce.html">
+                <a class="release-item" data-categoria="sertaneja" href="musicas/agora-chora-voce.html">
                     <img src="imagens/musicas/musicas_lançadas/agora_chora_voce.jpg" alt="Capa da música Agora Chora Você" loading="lazy">
                     <span>Agora Chora Você</span>
                 </a>
-                <a class="release-item" href="musicas/amar-sozinho.html">
+                <a class="release-item" data-categoria="sertaneja" href="musicas/amar-sozinho.html">
                     <img src="imagens/musicas/musicas_lançadas/amar_sozinho.jpg" alt="Capa da música Amar Sozinho" loading="lazy">
                     <span>Amar Sozinho</span>
                 </a>
-                <a class="release-item" href="musicas/coracao-nao-tem-botao-de-desligar.html">
+                <a class="release-item" data-categoria="sertaneja" href="musicas/coracao-nao-tem-botao-de-desligar.html">
                     <img src="imagens/musicas/musicas_lançadas/coracao_nao_tem_botao.jpg" alt="Capa da música Coração Não Tem Botão" loading="lazy">
                     <span>Coração Não Tem Botão</span>
                 </a>
-                <a class="release-item" href="musicas/coracao-sem-dono.html">
+                <a class="release-item" data-categoria="sertaneja" href="musicas/coracao-sem-dono.html">
                     <img src="imagens/musicas/musicas_lançadas/coracao_sem_dono.jpg" alt="Capa da música Coração Sem Dono" loading="lazy">
                     <span>Coração Sem Dono</span>
                 </a>
-                <a class="release-item" href="musicas/nem-fica-nem-vai.html">
+                <a class="release-item" data-categoria="sertaneja" href="musicas/nem-fica-nem-vai.html">
                     <img src="imagens/musicas/musicas_lançadas/nem_fica_nem_vai.jpg" alt="Capa da música Nem Fica Nem Vai" loading="lazy">
                     <span>Nem Fica Nem Vai</span>
                 </a>
-                <a class="release-item" href="musicas/noite-clara-de-emocao.html">
+                <a class="release-item" data-categoria="sertaneja" href="musicas/noite-clara-de-emocao.html">
                     <img src="imagens/musicas/musicas_lançadas/noite_clara.jpg" alt="Capa da música Noite Clara de Emoção" loading="lazy">
                     <span>Noite Clara de Emoção</span>
                 </a>
-                <a class="release-item" href="musicas/final-de-semana-chegou.html">
+                <a class="release-item" data-categoria="sertaneja" href="musicas/final-de-semana-chegou.html">
                     <img src="imagens/musicas/musicas_lançadas/final_de_semana.jpg" alt="Capa da música Final de Semana Chegou" loading="lazy">
                     <span>Final de Semana Chegou</span>
                 </a>
-                <a class="release-item" href="musicas/eu-vou-vou-vou.html">
+                <a class="release-item" data-categoria="sertaneja" href="musicas/eu-vou-vou-vou.html">
                     <img src="imagens/musicas/musicas_lançadas/eu_vou.jpg" alt="Capa da música Eu Vou" loading="lazy">
                     <span>Eu Vou</span>
                 </a>
-                <a class="release-item" href="musicas/ultima-vez-online.html">
+                <a class="release-item" data-categoria="sertaneja" href="musicas/ultima-vez-online.html">
                     <img src="imagens/musicas/musicas_lançadas/ultima_vez_online.jpg" alt="Capa da música Última Vez" loading="lazy">
                     <span>Última Vez</span>
                 </a>
-                <a class="release-item" href="musicas/promocao-de-sentimento.html">
+                <a class="release-item" data-categoria="sertaneja" href="musicas/promocao-de-sentimento.html">
                     <img src="imagens/musicas/musicas_lançadas/promocao_de_sentimento.jpg" alt="Capa da música Promoção de Sentimento" loading="lazy">
                     <span>Promoção de Sentimento</span>
                 </a>
-                <a class="release-item" href="musicas/voce-me-bloqueia-mas-nao-me-esquece.html">
+                <a class="release-item" data-categoria="sertaneja" href="musicas/voce-me-bloqueia-mas-nao-me-esquece.html">
                     <img src="imagens/musicas/musicas_lançadas/voce_me_bloqueia_mas_nao_me_esquece.jpg" alt="Capa da música Você Me Bloqueia, Mas Não Me Esquece" loading="lazy">
                     <span>Você Me Bloqueia, Mas Não Me Esquece</span>
                 </a>
-                <a class="release-item" href="musicas/dois-mundos-e-um-coracao.html">
+                <a class="release-item" data-categoria="sertaneja" href="musicas/dois-mundos-e-um-coracao.html">
                     <img src="imagens/musicas/musicas_lançadas/dois_mundos_em_um_coração.jpg" alt="Capa da música Dois Mundos e um Coração" loading="lazy">
                     <span>Dois Mundos e um Coração</span>
                 </a>
-                <a class="release-item" href="musicas/buen-camino.html">
+                <a class="release-item" data-categoria="fe-e-oracao" href="musicas/buen-camino.html">
                     <img src="imagens/musicas/musicas_lançadas/Buen_camino.jpg" alt="Capa da música Buen Camino" loading="lazy">
                     <span>Buen Camino</span>
                 </a>
-                <a class="release-item" href="musicas/voltei-pra-mim-quando-voltei-pra-ti.html">
+                <a class="release-item" data-categoria="gospel" href="musicas/voltei-pra-mim-quando-voltei-pra-ti.html">
                     <img src="imagens/musicas/musicas_lançadas/voltei_pra_mim_quando_voltei_pra_ti.jpg" alt="Capa da música Voltei Pra Mim, Quando Voltei Pra Ti" loading="lazy">
                     <span>Voltei Pra Mim, Quando Voltei Pra Ti</span>
                 </a>
-                <a class="release-item" href="musicas/ce-ta-doido.html">
+                <a class="release-item" data-categoria="sertaneja" href="musicas/ce-ta-doido.html">
                     <img src="imagens/musicas/musicas_lançadas/ce_ta_doido.jpg" alt="Capa da música Cê Tá Doido" loading="lazy">
                     <span>Cê Tá Doido</span>
                 </a>
@@ -210,41 +228,45 @@
                     <img src="imagens/musicas/musicas_lançadas/dragão_do_norte.jpg" alt="Capa da música Dragão do Norte" loading="lazy">
                     <span>Dragão do Norte</span>
                 </a>
-                <a class="release-item" href="musicas/no-banco-da-ram.html">
+                <a class="release-item" data-categoria="sertaneja" href="musicas/no-banco-da-ram.html">
                     <img src="imagens/musicas/musicas_lançadas/no_banco_da_ram.jpg" alt="Capa da música No Banco da RAM" loading="lazy">
                     <span>No Banco da RAM</span>
                 </a>
-                <a class="release-item" href="musicas/fatima-onde-a-estrada-reza.html">
+                <a class="release-item" data-categoria="fe-e-oracao" href="musicas/fatima-onde-a-estrada-reza.html">
                     <img src="imagens/musicas/musicas_lançadas/fatima_onde_a_estrada_reza.jpg" alt="Capa da música Fatima, Onde a Estrada Reza" loading="lazy">
                     <span>Fatima, Onde a Estrada Reza</span>
                 </a>
-                <a class="release-item" href="musicas/luz-de-paz.html">
-                    <img src="imagens/musicas/musicas_lançadas/Luz_de_paz.jpg
-                    " alt="Capa da música Luz de Paz" loading="lazy">
+                <a class="release-item" data-categoria="gospel" href="musicas/luz-de-paz.html">
+                    <img src="imagens/musicas/musicas_lançadas/Luz_de_paz.jpg" alt="Capa da música Luz de Paz" loading="lazy">
                     <span>Luz de Paz</span>
+                </a>
+                <a class="release-item" data-categoria="gospel" href="musicas/meu-canto-se-abraca.html">
+                    <img src="imagens/musicas/musicas_lançadas/meu_canto_se_abraca.jpg" alt="Capa da música Meu Canto se Abraça" loading="lazy">
+                    <span>Meu Canto se Abraça</span>
                 </a>
             </div>
         </section>
 
-        <section class="releases-section future-releases">
+        <section class="releases-section future-releases" id="proximos">
             <h2 class="section-title">Próximos Lançamentos</h2>
+            <div class="category-menu" role="group" aria-label="Filtrar próximos lançamentos por categoria">
+                <button type="button" class="category-btn" data-filtro="gospel" aria-pressed="false">Gospel</button>
+                <button type="button" class="category-btn" data-filtro="sertaneja" aria-pressed="false">Sertaneja</button>
+                <button type="button" class="category-btn" data-filtro="fe-e-oracao" aria-pressed="false">Fé e Oração</button>
+            </div>
             <div class="releases-grid">
                 
-                <div class="release-item future">
+                <div class="release-item future" data-categoria="sertaneja">
                     <img src="imagens/musicas/musicas_futuras/outros_planos.jpg" alt="Capa da música Outros Planos" loading="lazy">
                     <span>Outros Planos</span>
                 </div>
-                <div class="release-item future">
+                <div class="release-item future" data-categoria="sertaneja">
                     <img src="imagens/musicas/musicas_futuras/ce_e_a_cerveja.jpg" alt="Capa da música Cé e a Cerveja" loading="lazy">
                     <span>Cé e a Cerveja</span>
                 </div>
-                <div class="release-item future">
+                <div class="release-item future" data-categoria="sertaneja">
                     <img src="imagens/musicas/musicas_futuras/ce_e_a_cerveja2.jpg" alt="Capa da música Cé e a Cerveja 2" loading="lazy">
                     <span>Cé e a Cerveja 2</span>
-                </div>
-                <div class="release-item future">
-                    <img src="imagens/musicas/musicas_futuras/meu_canto_se_abraca.jpg" alt="Capa da música Meu Canto se Abraça" loading="lazy">
-                    <span>Meu Canto se Abraça</span>
                 </div>
             </div>
         </section>
@@ -299,7 +321,7 @@
             </div>
         </section>
 
-        <nav class="links">
+        <nav class="links" id="contato" aria-label="Redes sociais e contato">
             <a href="https://open.spotify.com/intl-pt/artist/5iSypS6a5pNCXe0ODkoCdI" target="_blank" class="link-card spotify" aria-label="Ouça MTX no Spotify">
                 <div class="icon"><i class="fab fa-spotify"></i></div>
                 <span>Ouça no Spotify</span>
